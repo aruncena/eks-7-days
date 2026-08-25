@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Push orders-api to Amazon ECR.
 set -euo pipefail
-REGION="${AWS_REGION:-us-east-1}"
+REGION="${AWS_REGION:-ap-south-1}"
 REPO="orders-api"
 TAG="${IMAGE_TAG:-v1}"
 ACCOUNT="$(aws sts get-caller-identity --query Account --output text)"

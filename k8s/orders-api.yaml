@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: ACCOUNT.dkr.ecr.us-east-1.amazonaws.com/orders-api:v1
+          image: ACCOUNT.dkr.ecr.ap-south-1.amazonaws.com/orders-api:v1
           ports:
             - containerPort: 8080
           env:

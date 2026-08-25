@@ -1,8 +1,8 @@
-# Push orders-api to Amazon ECR. Override region/account if needed:
-#   $env:AWS_REGION = "ap-south-1"; .\push-ecr.ps1
+# Push orders-api to Amazon ECR in ap-south-1.
+# Override: $env:AWS_REGION = "ap-south-1"; $env:IMAGE_TAG = "v1"; .\push-ecr.ps1
 
 $ErrorActionPreference = "Stop"
-$Region = if ($env:AWS_REGION) { $env:AWS_REGION } else { "us-east-1" }
+$Region = if ($env:AWS_REGION) { $env:AWS_REGION } else { "ap-south-1" }
 $Repo = "orders-api"
 $Tag = if ($env:IMAGE_TAG) { $env:IMAGE_TAG } else { "v1" }
 
